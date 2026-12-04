@@ -1,19 +1,19 @@
-# Logistics & Supply Chain MCP Servers for ChatGPT, Claude & Gemini (944 Software Tools)
+# Logistics & Supply Chain MCP Servers for ChatGPT, Claude & Gemini (1,174 Software Tools)
 
 [![Universal MCP connector](https://glama.ai/mcp/connectors/app.universalmcp/hub/badges/score.svg)](https://glama.ai/mcp/connectors/app.universalmcp/hub)
 [![Official MCP Registry](https://img.shields.io/badge/Official%20MCP%20Registry-app.universalmcp%2Fhub-2563eb)](https://registry.modelcontextprotocol.io/v0.1/servers/app.universalmcp%2Fhub/versions/latest)
 [![Pricing: 100% Free](https://img.shields.io/badge/Pricing-100%25%20Free-16a34a)](https://universalmcp.app)
-[![License: MIT](https://img.shields.io/badge/License-MIT-green.svg)](./LICENSE)
+[![License: MIT](https://img.shields.io/badge/License-MIT-green.svg)](https://github.com/LancasterAgentic/logistics-supply-chain-mcp-servers/blob/main/LICENSE)
 
-Connect **ChatGPT, Claude, Gemini, Claude Code, Cursor, VS Code, Windsurf, and AI agents** directly to **944 TMS, freight, fleet management, shipping, 3PL, and supply chain software** over stateless remote Streamable HTTP MCP.
+Connect **ChatGPT, Claude, Gemini, Claude Code, Cursor, VS Code, Windsurf, and AI agents** directly to **1,174 TMS, freight, fleet management, shipping, 3PL, and supply chain software** over stateless remote Streamable HTTP MCP.
 
-Powered by **[Universal MCP](https://universalmcp.app)** (full catalog: **120,607** deduped software tools), **100% Free** for individuals and teams with view-only defaults, per-user/per-area permissions, and zero stored business records (API keys and OAuth tokens are envelope-encrypted in our vault).
+Powered by **[Universal MCP](https://universalmcp.app)** (full catalog: **167,877** clean deduped software tools), **100% Free** for individuals and teams with view-only defaults, per-user/per-area permissions, and zero stored business records (API keys and OAuth tokens are envelope-encrypted in our vault).
 
-- **Website & Full Catalog (120,607 Tools):** [https://universalmcp.app](https://universalmcp.app)
+- **Website & Full Catalog (167,877 Tools):** [https://universalmcp.app](https://universalmcp.app)
 - **Flagship GitHub Hub:** [LancasterAgentic/universalmcp](https://github.com/LancasterAgentic/universalmcp)
 - **Flagship Multi-Software Hub Endpoint:** `https://api.universalmcp.app/mcp`
 - **Dedicated Per-Software Endpoints:** `https://api.universalmcp.app/mcp/<slug>`
-- **Machine-Readable Catalog:** [`catalog.json`](./catalog.json)
+- **Machine-Readable Catalog:** [`catalog.json`](https://github.com/LancasterAgentic/logistics-supply-chain-mcp-servers/blob/main/catalog.json)
 - **Operator:** **Lancaster Agentic LLC** (`2021 Synergy Ln, Sarasota, FL 34240, USA`; `support@lancasteragentic.com`)
 
 ---
@@ -40,16 +40,17 @@ Powered by **[Universal MCP](https://universalmcp.app)** (full catalog: **120,60
 
 ---
 
-## Browse All 944 Logistics & Supply Chain MCP Servers (4 Shards)
+## Browse All 1,174 Logistics & Supply Chain MCP Servers (5 Shards)
 
-Every single software tool in this vertical is organized into fast-loading `40-80 KB` Markdown shards under `stacks/` (starting at [`stacks/part-001.md`](./stacks/part-001.md)) so GitHub and search crawlers index 100% of endpoints without truncation:
+Every single software tool in this vertical is organized into fast-loading `40-80 KB` Markdown shards under `stacks/` (starting at [`stacks/part-001.md`](https://github.com/LancasterAgentic/logistics-supply-chain-mcp-servers/blob/main/stacks/part-001.md)) so GitHub and search crawlers index 100% of endpoints via crawlable `/blob/main/` links without truncation:
 
 | Shard | Tools | Alphabetical Range | File Size | Endpoint Table |
 |---|---:|---|---:|---|
-| **Part 001** | 250 | `2-Track Platform` to `Fleet Connect` | 60.1 KB | [Browse 250 Tools](./stacks/part-001.md) |
-| **Part 002** | 249 | `Fleet Finesse` to `Medigen Suite` | 60.1 KB | [Browse 249 Tools](./stacks/part-002.md) |
-| **Part 003** | 250 | `Medplum` to `Spedly` | 60.1 KB | [Browse 250 Tools](./stacks/part-003.md) |
-| **Part 004** | 195 | `Sprint Network` to `ZonnaGPS` | 47.9 KB | [Browse 195 Tools](./stacks/part-004.md) |
+| **Part 001** | 248 | `2-Track Platform` to `Dray Insight` | 60.1 KB | [Browse 248 Tools](https://github.com/LancasterAgentic/logistics-supply-chain-mcp-servers/blob/main/stacks/part-001.md) |
+| **Part 002** | 248 | `Draydex` to `IFTADesk` | 60.3 KB | [Browse 248 Tools](https://github.com/LancasterAgentic/logistics-supply-chain-mcp-servers/blob/main/stacks/part-002.md) |
+| **Part 003** | 246 | `IKOMSOFT Driver App (App Conduce)` to `PlutusGPS` | 60.2 KB | [Browse 246 Tools](https://github.com/LancasterAgentic/logistics-supply-chain-mcp-servers/blob/main/stacks/part-003.md) |
+| **Part 004** | 247 | `Polpoo` to `TerraTraax` | 60.3 KB | [Browse 247 Tools](https://github.com/LancasterAgentic/logistics-supply-chain-mcp-servers/blob/main/stacks/part-004.md) |
+| **Part 005** | 185 | `Teslemetry` to `Zula360 Logistics Platform` | 46.1 KB | [Browse 185 Tools](https://github.com/LancasterAgentic/logistics-supply-chain-mcp-servers/blob/main/stacks/part-005.md) |
 
 ---
 
