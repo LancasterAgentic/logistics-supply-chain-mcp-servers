@@ -18,6 +18,26 @@ Powered by **[Universal MCP](https://universalmcp.app)** (full catalog: **167,87
 
 ---
 
+<!-- START:BUSINESS_SUBCATEGORIES -->
+## Browse Logistics & Supply Chain by Business Sub-Category (10 Niche Guides)
+
+Jump straight to curated sub-industry MCP guides with real-world buyer prompts, read-only safety guidance, copy-paste configs, and matching software tables — also mirrored as static HTML docs at [lancasteragentic.github.io/logistics/](https://lancasteragentic.github.io/logistics/) and live at [https://universalmcp.app/category/logistics-and-fleet](https://universalmcp.app/category/logistics-and-fleet):
+
+| Business Sub-Category Guide | Matching Tools | HTML Docs Mirror |
+|---|---:|---|
+| **[Freight Brokerage & Transportation Management (TMS)](https://github.com/LancasterAgentic/logistics-supply-chain-mcp-servers/blob/main/industries/freight-tms-mcp-servers.md)** | 263 | [Docs Page](https://lancasteragentic.github.io/logistics/freight-tms/) |
+| **[Warehouse Management (WMS) & Inventory Control](https://github.com/LancasterAgentic/logistics-supply-chain-mcp-servers/blob/main/industries/warehouse-wms-mcp-servers.md)** | 737 | [Docs Page](https://lancasteragentic.github.io/logistics/warehouse-wms/) |
+| **[Fleet Management, ELD & GPS Telematics](https://github.com/LancasterAgentic/logistics-supply-chain-mcp-servers/blob/main/industries/fleet-eld-telematics-mcp-servers.md)** | 600 | [Docs Page](https://lancasteragentic.github.io/logistics/fleet-eld-telematics/) |
+| **[Last-Mile Delivery & Route Optimization](https://github.com/LancasterAgentic/logistics-supply-chain-mcp-servers/blob/main/industries/last-mile-delivery-mcp-servers.md)** | 227 | [Docs Page](https://lancasteragentic.github.io/logistics/last-mile-delivery/) |
+| **[Ocean, Air Freight Forwarding & Customs](https://github.com/LancasterAgentic/logistics-supply-chain-mcp-servers/blob/main/industries/customs-ocean-air-forwarding-mcp-servers.md)** | 126 | [Docs Page](https://lancasteragentic.github.io/logistics/customs-ocean-air-forwarding/) |
+| **[3PL & E-Commerce Fulfillment Operations](https://github.com/LancasterAgentic/logistics-supply-chain-mcp-servers/blob/main/industries/3pl-fulfillment-mcp-servers.md)** | 300 | [Docs Page](https://lancasteragentic.github.io/logistics/3pl-fulfillment/) |
+| **[Multi-Carrier Parcel Shipping & Rate Shopping](https://github.com/LancasterAgentic/logistics-supply-chain-mcp-servers/blob/main/industries/parcel-shipping-rates-mcp-servers.md)** | 419 | [Docs Page](https://lancasteragentic.github.io/logistics/parcel-shipping-rates/) |
+| **[Yard Management (YMS) & Dock Scheduling](https://github.com/LancasterAgentic/logistics-supply-chain-mcp-servers/blob/main/industries/yard-dock-management-mcp-servers.md)** | 181 | [Docs Page](https://lancasteragentic.github.io/logistics/yard-dock-management/) |
+| **[Cold Chain, Reefer & Temperature Logistics](https://github.com/LancasterAgentic/logistics-supply-chain-mcp-servers/blob/main/industries/cold-chain-monitoring-mcp-servers.md)** | 227 | [Docs Page](https://lancasteragentic.github.io/logistics/cold-chain-monitoring/) |
+| **[Supply Chain Visibility & Control Towers](https://github.com/LancasterAgentic/logistics-supply-chain-mcp-servers/blob/main/industries/supply-chain-visibility-mcp-servers.md)** | 260 | [Docs Page](https://lancasteragentic.github.io/logistics/supply-chain-visibility/) |
+
+<!-- END:BUSINESS_SUBCATEGORIES -->
+
 ## Featured Logistics & Supply Chain Software Integrations
 
 | Software | Category | Description | Connect |
