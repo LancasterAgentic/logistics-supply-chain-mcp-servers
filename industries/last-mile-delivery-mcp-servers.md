@@ -180,4 +180,4 @@ Powered by **[Universal MCP](https://universalmcp.app)** (**167,877** clean dedu
 - **Live Web Directory Category:** [Logistics & Supply Chain on universalmcp.app](https://universalmcp.app/category/logistics-and-fleet)
 - **Static HTML Docs Mirror:** [lancasteragentic.github.io/logistics/last-mile-delivery/](https://lancasteragentic.github.io/logistics/last-mile-delivery/)
 - **Flagship Hub:** [LancasterAgentic/universalmcp](https://github.com/LancasterAgentic/universalmcp)
-- **Operator:** **Lancaster Agentic LLC** (`2021 Synergy Ln, Sarasota, FL 34240, USA`; `support@lancasteragentic.com`)
+- **Operator:** **Lancaster Agentic LLC** (`Sarasota, FL, USA`; `support@lancasteragentic.com`)
