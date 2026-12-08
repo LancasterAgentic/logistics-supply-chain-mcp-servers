@@ -1,0 +1,16 @@
+{
+  "mcpServers": {
+    "universalmcp": {
+      "url": "https://api.universalmcp.app/mcp"
+    },
+    "dhl": {
+      "url": "https://api.universalmcp.app/mcp/dhl"
+    },
+    "oracle-transportation-management-otm": {
+      "url": "https://api.universalmcp.app/mcp/oracle-transportation-management-otm"
+    },
+    "innovative-ies-tms": {
+      "url": "https://api.universalmcp.app/mcp/innovative-ies-tms"
+    }
+  }
+}
